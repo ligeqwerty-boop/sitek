@@ -1,0 +1,6 @@
+{
+  "name": "Лиза Мамошина — Фотографии",
+  "description": "Минималистичная фотогалерея Лизы Мамошиной",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
